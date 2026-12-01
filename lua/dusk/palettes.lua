@@ -93,7 +93,7 @@ M.dark = {
 
 	-- 16-color ANSI terminal palette (slots 0-15)
 	ansi = {
-		"#1c1f24", -- 0  black (recessed pill & fzf selection surface)
+		"#121519", -- 0  black (recessed pill & fzf selection surface below `#1c2025`)
 		"#f28891", -- 1  red (bright coral-crimson)
 		"#82cf8c", -- 2  green (crisp forest-mint)
 		"#d6a465", -- 3  yellow (honey-amber)
