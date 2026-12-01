@@ -93,22 +93,22 @@ M.dark = {
 
 	-- 16-color ANSI terminal palette (slots 0-15)
 	ansi = {
-		"#2c323a", -- 0  black
-		"#d16872", -- 1  red (crimson)
-		"#6bb578", -- 2  green (forest)
-		"#e5c07b", -- 3  yellow (warm gold)
-		"#7caad9", -- 4  blue (sky)
+		"#1c1f24", -- 0  black (recessed pill & fzf selection surface)
+		"#f28891", -- 1  red (bright coral-crimson)
+		"#82cf8c", -- 2  green (crisp forest-mint)
+		"#d6a465", -- 3  yellow (honey-amber)
+		"#d6a465", -- 4  blue (honey-amber literal accent)
 		"#af86d1", -- 5  magenta (lavender)
 		"#78b5b2", -- 6  cyan (pastel teal)
-		"#c6ccd7", -- 7  white (muted fg)
-		"#7f8490", -- 8  bright black (grey)
-		"#e06c75", -- 9  bright red (coral)
-		"#98c379", -- 10 bright green (sage)
-		"#f39660", -- 11 bright yellow (warm peach)
-		"#74ade9", -- 12 bright blue (bright sky)
+		"#dcdfe6", -- 7  white (crisp light metadata fg)
+		"#8b92a1", -- 8  bright black (grey)
+		"#fa98a0", -- 9  bright red (vivid coral)
+		"#98db9f", -- 10 bright green (bright sage)
+		"#d6a465", -- 11 bright yellow (directory accent: honey-amber in dark)
+		"#d6a465", -- 12 bright blue (honey-amber)
 		"#c29de0", -- 13 bright magenta (bright lavender)
 		"#8ec7c4", -- 14 bright cyan (bright teal)
-		"#eceef0", -- 15 bright white (alabaster fg)
+		"#f5f7fa", -- 15 bright white (alabaster fg)
 	},
 }
 
@@ -211,6 +211,26 @@ M.light = {
 	icon_purple = "#8259b0",
 	icon_red = "#a84856",
 	icon_yellow = "#9e6d24",
+
+	-- 16-color ANSI terminal palette tuned for `#eceef0` (matches WezTerm `dusk-dawn`)
+	ansi = {
+		"#d7dbe1", -- 0  black (bg2 surface for pills & fzf selection)
+		"#730f20", -- 1  red (deep dark garnet)
+		"#054f1d", -- 2  green (deep emerald-pine)
+		"#853706", -- 3  yellow (burnt amber-orange for crisp folders & literals)
+		"#853706", -- 4  blue (burnt amber-orange literal accent)
+		"#59269e", -- 5  magenta (royal purple)
+		"#16686e", -- 6  cyan (deep teal)
+		"#3a414d", -- 7  white (crisp slate metadata fg)
+		"#505866", -- 8  bright black (darker readable secondary grey)
+		"#a3152c", -- 9  bright red (deep error red)
+		"#0d5e2b", -- 10 bright green (deep emerald)
+		"#59269e", -- 11 bright yellow (directory accent: royal purple in light)
+		"#853706", -- 12 bright blue (burnt amber-orange)
+		"#6f3ab8", -- 13 bright magenta (bright royal purple)
+		"#1c767d", -- 14 bright cyan (bright teal)
+		"#0b0d11", -- 15 bright white (crisp ink so SGR 97 stays readable on light)
+	},
 }
 
 return M
